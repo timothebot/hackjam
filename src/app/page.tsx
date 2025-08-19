@@ -38,7 +38,7 @@ export default function Home() {
                 <a
                     className="underline"
                     target={"_blank"}
-                    href="https://github.com/timothebot"
+                    href="https://github.com/timothebot/hackjam"
                     title="HackJam.dev repository"
                 >
                     HackJam.dev repo
