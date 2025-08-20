@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function Join() {
     return (
-        <div className="mx-auto max-w-xl relative grid place-content-center">
+        <div className="mx-auto max-w-xl mt-16 relative grid place-content-center">
             <a
                 href="https://discord.gg/HagUHAs9gG"
                 className="absolute top-1/2 left-1/2 rounded-xl not-md:min-w-56 px-3 py-4 border-4 cursor-pointer font-bold -translate-1/2 text-xl md:text-2xl hover:bg-[var(--hj-hsl)] dark:hover:text-shadow-stone-950 dark:text-white"

@@ -20,7 +20,7 @@ export default function About() {
                     app (or a prototype) that combines two app types.
                 </p>
             </div>
-            <div className="sm:flex gap-1 my-16 items-center">
+            <div className="sm:flex gap-2 sm:gap-1 my-16 items-center">
                 <div className="not-sm:float-right sm:order-1 sm:w-64 grid place-content-center">
                     <Image
                         src={"/winner.png"}
@@ -39,7 +39,7 @@ export default function About() {
                 <p className="text-xl md:mt-16">
                     Your creation should <u>uniquely combine two different app types</u>. Maybe they match, maybe they require a creative solution.
                 </p>
-                <div className="h-full not-md:w-full">
+                <div className="h-full not-md:mt-12 not-md:w-full">
                     <AppType />
                 </div>
             </div>
