@@ -10,7 +10,7 @@ export default function Join() {
                 Join Discord Server
             </a>
             <Image
-                src={"/join.png"}
+                src={"/join.gif"}
                 height={100}
                 width={200}
                 alt="idea"

@@ -7,7 +7,7 @@ export default function About() {
             <div className="sm:flex gap-4 my-16 items-center">
                 <div className="not-sm:float-left sm:w-96 md:w-54 grid place-content-center">
                     <Image
-                        src={"/question.png"}
+                        src={"/question.gif"}
                         height={100}
                         width={80}
                         alt="idea"
@@ -23,7 +23,7 @@ export default function About() {
             <div className="sm:flex gap-2 sm:gap-1 my-16 items-center">
                 <div className="not-sm:float-right sm:order-1 sm:w-64 grid place-content-center">
                     <Image
-                        src={"/winner.png"}
+                        src={"/winner.gif"}
                         height={100}
                         width={80}
                         alt="idea"

@@ -80,7 +80,7 @@ export default function AppType() {
             onClick={() => setIdeas(getRandomIdeas())}
             className="bg-stone-200 w-full md:w-64 relative rounded-xl px-3 pt-6 text-center mt-16 cursor-pointer hover:bg-stone-300 dark:bg-stone-900 dark:hover:bg-stone-800">
             <Image
-                src={"/idea.png"}
+                src={"/idea.gif"}
                 height={100}
                 width={80}
                 alt="idea"
